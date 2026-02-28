@@ -1,0 +1,17 @@
+{
+  "name": "rfc-protocol-tester",
+  "version": "1.0.0",
+  "description": "RFC协议解析和测试点提取工具",
+  "main": "rfc_parser/main.py",
+  "scripts": {
+    "start": "python rfc_parser/main.py",
+    "download": "python rfc_parser/main.py --download",
+    "parse": "python rfc_parser/main.py --parse",
+    "generate": "python rfc_parser/main.py --generate"
+  },
+  "dependencies": {
+    "requests": "^2.31.0",
+    "beautifulsoup4": "^4.12.2",
+    "pyyaml": "^6.0"
+  }
+}

@@ -1,0 +1,63 @@
+# OSPFv2 RFC Documents Configuration
+
+ospfv2_rfcs:
+  - rfc_number: "2328"
+    title: "OSPF Version 2"
+    description: "OSPF Version 2核心协议规范"
+    updates: ["2178"]
+    updated_by: ["5709", "6549", "6845", "6860", "7474", "8042", "9355"]
+    url: "https://www.rfc-editor.org/rfc/rfc2328.txt"
+    status: "Internet Standard"
+    
+  - rfc_number: "5709"
+    title: "OSPFv2 HMAC-SHA Cryptographic Authentication"
+    description: "OSPFv2 HMAC-SHA加密认证"
+    updates: ["2328"]
+    url: "https://www.rfc-editor.org/rfc/rfc5709.txt"
+    status: "Proposed Standard"
+    
+  - rfc_number: "6549"
+    title: "OSPFv2 with Graceful Restart"
+    description: "OSPFv2优雅重启扩展"
+    updates: ["2328"]
+    url: "https://www.rfc-editor.org/rfc/rfc6549.txt"
+    status: "Proposed Standard"
+    
+  - rfc_number: "6845"
+    title: "OSPFv2 Hybrid Broadcast and Point-to-Point Interface Type"
+    description: "OSPFv2混合广播和点对点接口类型"
+    updates: ["2328"]
+    url: "https://www.rfc-editor.org/rfc/rfc6845.txt"
+    status: "Proposed Standard"
+    
+  - rfc_number: "6860"
+    title: "Defending OSPF against Routing Attacks"
+    description: "OSPF路由攻击防护"
+    updates: ["2328"]
+    url: "https://www.rfc-editor.org/rfc/rfc6860.txt"
+    status: "Proposed Standard"
+    
+  - rfc_number: "7474"
+    title: "OSPFv2 Security Extension for MD5 Authentication"
+    description: "OSPFv2 MD5认证安全扩展"
+    updates: ["2328", "5709"]
+    url: "https://www.rfc-editor.org/rfc/rfc7474.txt"
+    status: "Proposed Standard"
+    
+  - rfc_number: "8042"
+    title: "OSPF Two-Part Metric"
+    description: "OSPF双部分度量"
+    updates: ["2328"]
+    url: "https://www.rfc-editor.org/rfc/rfc8042.txt"
+    status: "Proposed Standard"
+    
+  - rfc_number: "9355"
+    title: "OSPFv3 with Indigenous BFD"
+    description: "OSPFv3原生BFD支持"
+    updates: ["2328"]
+    url: "https://www.rfc-editor.org/rfc/rfc9355.txt"
+    status: "Proposed Standard"
+
+protocol_name: "OSPFv2"
+protocol_version: "2"
+protocol_port: 89
